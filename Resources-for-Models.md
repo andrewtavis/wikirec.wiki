@@ -6,7 +6,7 @@
 
 ### Doc2vec
 
-- Overview articles: [Wikipedia (Word2vec)](https://en.wikipedia.org/wiki/Word2vec), [Medium](https://medium.com/wisio/a-gentle-introduction-to-doc2vec-db3e8c0cce5e)
+- Overview articles: [Wikipedia](https://en.wikipedia.org/wiki/Word2vec) (Word2vec), [Medium](https://medium.com/wisio/a-gentle-introduction-to-doc2vec-db3e8c0cce5e)
 - Overview videos: [PyData Berlin](https://www.youtube.com/results?search_query=doc2vec+explained)
 - Implementation used: [gensim](https://github.com/RaRe-Technologies/gensim) (see [model documentation](https://radimrehurek.com/gensim_3.8.3/models/doc2vec.html) (v3.8.3))
 
