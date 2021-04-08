@@ -1,6 +1,4 @@
-# wikirec Wiki
-
-## Resources for Models
+# Resources for Models
 
 ### BERT
 
