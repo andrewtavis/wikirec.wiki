@@ -1,5 +1,3 @@
-# Resources for Models
-
 ### BERT
 
 - Overview articles: [Wikipedia](https://en.wikipedia.org/wiki/BERT_(language_model)), [Google AI](https://ai.googleblog.com/2018/11/open-sourcing-bert-state-of-art-pre.html), [Medium](https://towardsdatascience.com/bert-explained-state-of-the-art-language-model-for-nlp-f8b21a9b6270)
