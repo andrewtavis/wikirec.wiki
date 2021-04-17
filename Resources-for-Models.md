@@ -21,3 +21,9 @@
 - Overview articles: [Wikipedia](https://en.wikipedia.org/wiki/Tf%E2%80%93idf), [Medium](https://towardsdatascience.com/natural-language-processing-feature-engineering-using-tf-idf-e8b9d00e7e76)
 - Overview videos: [RevMachineLearning](https://www.youtube.com/watch?v=4vT4fzjkGCQ)
 - Implementation used: [scikit-learn](https://github.com/scikit-learn/scikit-learn) (see [model documentation](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html))
+
+### t-SNE
+
+- Overview articles: [Wikipedia](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding), [Distill](https://distill.pub/2016/misread-tsne/)
+- Overview videos: [StatQuest](https://www.youtube.com/watch?v=NEaUSP4YerM)
+- Implementation used: [scikit-learn](https://github.com/scikit-learn/scikit-learn) (see [model documentation](https://scikit-learn.org/stable/modules/generated/sklearn.manifold.TSNE.html))
